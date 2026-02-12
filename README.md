@@ -33,13 +33,25 @@ A full-stack perfume e-commerce web application built using the MERN stack (Mong
 ---
 
 ##  Project Structure
-
+~~~
 perfume-shop/
-│
-├── client/ # React Frontend (Vite)
-├── server/ # Express Backend
-└── README.md
+├─ client/ # React (Vite) frontend
+│ ├─ public/
+│ │ └─ img/ # product images (e.g., citrus-muse.jpg)
+│ └─ src/
+│ ├─ components/
+│ ├─ pages/
+│ ├─ main.jsx
+│ └─ styles.css
+├─ server/ # Node/Express backend
+│ ├─ models/ # Mongoose schemas (Product, Review)
+│ ├─ routes/ # Express routers (products, reviews)
+│ ├─ server.js # app entry
+│ ├─ seed.js # seeds sample data
+│ └─ .env.example # env template (copy to .env)
+└─ README.md
 
+~~~
 
 ---
 
